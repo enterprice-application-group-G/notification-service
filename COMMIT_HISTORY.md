@@ -1,1 +1,2 @@
 ﻿- chore(notification): initial spring boot setup
+- feat(notification): implement rabbitmq listener
