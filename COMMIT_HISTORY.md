@@ -1,2 +1,3 @@
 ﻿- chore(notification): initial spring boot setup
 - feat(notification): implement rabbitmq listener
+- docs(notification): add README.md with instructions
