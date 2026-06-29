@@ -1,6 +1,5 @@
 package com.ecommerce.notification.listener;
 
-import com.ecommerce.notification.config.RabbitMQConfig;
 import com.ecommerce.notification.dto.OrderMessage;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
@@ -12,7 +11,7 @@ public class NotificationListener {
 
     private static final Logger logger = LoggerFactory.getLogger(NotificationListener.class);
 
-    @RabbitListener(queues = RabbitMQConfig.QUEUE_NAME)
+    @RabbitListener(queues = "${app.rabbitmq.queue}")
     public void handleOrderMessage(OrderMessage message) {
         logger.info("--------------------------------------------------");
         logger.info("Received new order message from RabbitMQ");

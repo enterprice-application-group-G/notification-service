@@ -5,6 +5,14 @@ spring:
   application:
     name: notification-service
   rabbitmq:
-    host: localhost
-    port: 5672
+    host: ${RABBITMQ_HOST:localhost}
+    port: ${RABBITMQ_PORT:5672}
+    username: ${RABBITMQ_USERNAME:guest}
+    password: ${RABBITMQ_PASSWORD:guest}
+
+app:
+  rabbitmq:
+    queue: ${ORDER_QUEUE:order_queue}
+    exchange: ${ORDER_EXCHANGE:orders.exchange}
+    routing-key: ${ORDER_ROUTING_KEY:orders.created}
 
